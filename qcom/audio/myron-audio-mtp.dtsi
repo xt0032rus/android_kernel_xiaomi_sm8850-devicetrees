@@ -458,3 +458,8 @@
 		};
 	};
 };
+&lpi_dmic1_clk_active {
+	config {
+		drive-strength = <4>;
+	};
+};
